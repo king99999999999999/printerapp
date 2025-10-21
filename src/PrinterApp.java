@@ -20,5 +20,6 @@ public class PrinterApp {
         System.out.println((int)number1 + " / " + (int)number2 + " = " + division);
         subtraction = number1 - number2;
         System.out.println((int)number1 + " - " + (int)number2 + " = " + (int)subtraction);
+        //good idea shaharear Ahmed Badhon
     }
 }
